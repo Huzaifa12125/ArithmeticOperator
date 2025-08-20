@@ -1,0 +1,10 @@
+# write a program to show the functionality of Arithmetic operator
+a=int(input("\tEnter the value of a : "))
+b=int(input("\tEnter the value of b : "))
+print("\tsum of {} and {} : {} ".format(a,b,a+b))
+print("\tsub of {} and {} : {} ".format(a,b,a-b))
+print("\tmultiply of {} and {} : {} ".format(a,b,a*b))
+print("\tDivision of {} and {} : {} ".format(a,b,a/b))
+print("\tFloor Division of {} and {} : {} ".format(a,b,a//b))
+print("\tmodulo of {} and {} : {} ".format(a,b,a%b))
+print("\tExponent of {} and {} : {} ".format(a,b,a**b))
